@@ -1,0 +1,64 @@
+{
+  "data": {
+    "Info": {
+      "AddressingMode": "",
+      "BroadcastListOwner": "",
+      "BroadcastRecipients": null,
+      "Category": "",
+      "Chat": "553184736688@s.whatsapp.net",
+      "DeviceSentMeta": null,
+      "Edit": "",
+      "ID": "3ACB3BA507272335F722",
+      "IsFromMe": false,
+      "IsGroup": false,
+      "MediaType": "",
+      "MsgBotInfo": { "EditSenderTimestampMS": "0001-01-01T00:00:00Z", "EditTargetID": "", "EditType": "" },
+      "MsgMetaInfo": {
+        "DeprecatedLIDSession": null,
+        "TargetChat": "",
+        "TargetID": "",
+        "TargetSender": "",
+        "ThreadMessageID": "",
+        "ThreadMessageSenderJID": ""
+      },
+      "Multicast": false,
+      "PushName": "Thumendes",
+      "RecipientAlt": "",
+      "Sender": "553184736688@s.whatsapp.net",
+      "SenderAlt": "236553964142738@lid",
+      "ServerID": 0,
+      "Timestamp": "2026-07-01T17:56:47-03:00",
+      "Type": "text",
+      "VerifiedName": null
+    },
+    "IsBotInvoke": false,
+    "IsDocumentWithCaption": false,
+    "IsEdit": false,
+    "IsEphemeral": false,
+    "IsLottieSticker": false,
+    "IsViewOnce": false,
+    "IsViewOnceV2": false,
+    "IsViewOnceV2Extension": false,
+    "Message": {
+      "conversation": "vote: C",
+      "messageContextInfo": {
+        "deviceListMetadata": {
+          "recipientKeyHash": "3fe/lpZHhIzvBA==",
+          "recipientTimestamp": 1781806927,
+          "senderKeyHash": "s5Slc4l4DkMDdA==",
+          "senderTimestamp": 1782849086
+        },
+        "deviceListMetadataVersion": 2,
+        "messageSecret": "8PpF2C7q8SiuB/tzGabLLLv6hXR3FnHUETtRrVIlvvQ="
+      }
+    },
+    "NewsletterMeta": null,
+    "RetryCount": 0,
+    "SourceWebMsg": null,
+    "UnavailableRequestID": ""
+  },
+  "event": "Message",
+  "instanceId": "f60d5285-f1b1-42a4-a809-73ca66ca74f0",
+  "instanceName": "ARTHUR",
+  "instanceToken": "0aece125-33b8-40d7-8e77-2894140902ad"
+}
